@@ -1,0 +1,108 @@
+<div id="tennis-mail-clean" aria-label="Light-mode tennis email mockup">
+<style>
+#tennis-mail-clean {color-scheme:only light;padding:16px 0;background:transparent;}
+#tennis-mail-clean .tm-paper {box-sizing:border-box;width:100%;max-width:600px;margin:0 auto;background:#fff;color:#222825;border:1px solid #e4e8e5;border-radius:16px;padding:30px 28px 24px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-size:14px;line-height:1.5;}
+#tennis-mail-clean .tm-paper * {box-sizing:border-box;}
+#tennis-mail-clean .tm-brand {margin:0;color:#bb604e;font-size:11px;line-height:16px;font-weight:600;letter-spacing:1.8px;}
+#tennis-mail-clean h1 {margin:14px 0 5px;color:#222825;font-size:28px;line-height:34px;letter-spacing:-.9px;font-weight:600;}
+#tennis-mail-clean .tm-date {margin:0;color:#59645e;font-size:14px;line-height:21px;}
+#tennis-mail-clean .tm-meta {margin:5px 0 0;color:#657169;font-size:12px;line-height:18px;}
+#tennis-mail-clean .tm-legend {margin:20px 0 19px;display:flex;flex-wrap:wrap;gap:8px 16px;font-size:12px;line-height:18px;color:#59645e;}
+#tennis-mail-clean .tm-key {display:inline-flex;align-items:center;gap:6px;white-space:nowrap;}
+#tennis-mail-clean .tm-swatch {display:inline-block;width:12px;height:12px;border-radius:3px;flex:0 0 12px;}
+#tennis-mail-clean .tm-available {background:#9bd2b2;}
+#tennis-mail-clean .tm-reserved {background:#e8ece9;}
+#tennis-mail-clean .tm-partial {background:#f3ce80;}
+#tennis-mail-clean .tm-outside {background:#fff;border:1px dashed #c8d0ca;}
+#tennis-mail-clean .tm-grid {width:100%;table-layout:fixed;border-collapse:separate;border-spacing:0;margin:0;font-variant-numeric:tabular-nums;color:#222825;}
+#tennis-mail-clean .tm-col-time {width:18%;}
+#tennis-mail-clean .tm-col-court {width:19.5%;}
+#tennis-mail-clean .tm-col-gap {width:4%;}
+#tennis-mail-clean .tm-grid th,#tennis-mail-clean .tm-grid td {border:0;margin:0;vertical-align:middle;}
+#tennis-mail-clean .tm-grid .tm-park {padding:14px 0 3px;border-top:1px solid #e4e8e5;text-align:center;font-size:15px;line-height:21px;font-weight:600;color:#222825;}
+#tennis-mail-clean .tm-park span {display:block;font-size:11px;line-height:17px;font-weight:400;color:#657169;}
+#tennis-mail-clean .tm-grid .tm-court {padding:7px 0 11px;text-align:center;font-size:11px;line-height:16px;font-weight:400;color:#657169;}
+#tennis-mail-clean .tm-grid .tm-timehead {padding:0 0 11px;text-align:left;vertical-align:bottom;font-size:11px;line-height:16px;font-weight:400;color:#657169;}
+#tennis-mail-clean .tm-grid tbody th {padding:2px 4px 2px 0;text-align:left;font-weight:400;font-size:11px;line-height:20px;white-space:nowrap;color:#59645e;}
+#tennis-mail-clean .tm-grid tbody td {padding:2px 3px;height:24px;}
+#tennis-mail-clean .tm-grid .tm-gap {padding:0;}
+#tennis-mail-clean .tm-cell {display:block;width:100%;height:20px;border-radius:3px;}
+#tennis-mail-clean .tm-grid tr.tm-hour th {color:#222825;font-weight:700;}
+#tennis-mail-clean .tm-grid tbody tr.tm-hour > th,#tennis-mail-clean .tm-grid tbody tr.tm-hour > td {border-top:1px solid #d4dcd6;padding-top:5px;}
+#tennis-mail-clean .tm-grid tbody tr:not(.tm-hour) > th,#tennis-mail-clean .tm-grid tbody tr:not(.tm-hour) > td {padding-bottom:5px;}
+#tennis-mail-clean .tm-detail {margin:14px 0 0;padding:11px 0 0;border-top:1px solid #e4e8e5;font-size:12px;line-height:19px;color:#59645e;}
+#tennis-mail-clean .tm-detail b {font-weight:500;color:#222825;}
+#tennis-mail-clean .tm-link {display:inline-block;margin:17px 0 0;color:#285f46;font-size:13px;line-height:20px;font-weight:500;text-decoration:underline;text-underline-offset:3px;}
+#tennis-mail-clean .tm-note {margin:10px 0 0;color:#657169;font-size:11px;line-height:17px;}
+#tennis-mail-clean .tm-caption {margin:12px 0 0;text-align:center;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-size:12px;line-height:18px;color:#757f79;}
+@media(max-width:420px){
+#tennis-mail-clean {padding:4px 0;}
+#tennis-mail-clean .tm-paper {padding:22px 14px 20px;border-radius:12px;}
+#tennis-mail-clean h1 {font-size:26px;line-height:32px;}
+#tennis-mail-clean .tm-legend {display:grid;grid-template-columns:1fr 1fr;gap:7px 8px;margin:17px 0;}
+#tennis-mail-clean .tm-col-time {width:22%;}
+#tennis-mail-clean .tm-col-court {width:18.5%;}
+#tennis-mail-clean .tm-grid .tm-park {font-size:13px;line-height:19px;}
+#tennis-mail-clean .tm-grid tbody td {padding-left:2px;padding-right:2px;}
+#tennis-mail-clean .tm-grid tbody th {font-size:11px;}
+}
+</style>
+<article class="tm-paper">
+<p class="tm-brand">BERKELEY TENNIS</p>
+<h1>Your day on court.</h1>
+<p class="tm-date">Wednesday, December 9</p>
+<p class="tm-meta">Checked 10:00 AM &middot; 30-min blocks &middot; Pacific</p>
+<div class="tm-legend" aria-label="Availability colors">
+<span class="tm-key"><span class="tm-swatch tm-available" aria-hidden="true"></span>30 min available</span>
+<span class="tm-key"><span class="tm-swatch tm-reserved" aria-hidden="true"></span>Reserved / blocked</span>
+<span class="tm-key"><span class="tm-swatch tm-partial" aria-hidden="true"></span>Under 30 min free</span>
+<span class="tm-key"><span class="tm-swatch tm-outside" aria-hidden="true"></span>Outside booking hours</span>
+</div>
+<table class="tm-grid" aria-label="Illustrative availability: each row is a 30-minute interval. Colors are explained in the legend.">
+<colgroup><col class="tm-col-time"><col class="tm-col-court"><col class="tm-col-court"><col class="tm-col-gap"><col class="tm-col-court"><col class="tm-col-court"></colgroup>
+<thead>
+<tr><th rowspan="2" class="tm-timehead" scope="col">Start time</th><th colspan="2" class="tm-park" scope="colgroup">Live Oak<span>Lighted courts</span></th><th rowspan="2" class="tm-gap" aria-hidden="true"></th><th colspan="2" class="tm-park" scope="colgroup">Rose Garden<span>No lights</span></th></tr>
+<tr><th class="tm-court" scope="col">Court 1</th><th class="tm-court" scope="col">Court 2</th><th class="tm-court" scope="col">Court 1</th><th class="tm-court" scope="col">Court 2</th></tr>
+</thead>
+<tbody>
+<tr class="tm-hour"><th scope="row">6:00 AM</th><td aria-label="Live Oak Court 1: outside booking hours"><span class="tm-cell tm-outside"></span></td><td aria-label="Live Oak Court 2: outside booking hours"><span class="tm-cell tm-outside"></span></td><td class="tm-gap"></td><td aria-label="Rose Garden Court 1: outside booking hours"><span class="tm-cell tm-outside"></span></td><td aria-label="Rose Garden Court 2: outside booking hours"><span class="tm-cell tm-outside"></span></td></tr>
+<tr><th scope="row">6:30 AM</th><td aria-label="Live Oak Court 1: outside booking hours"><span class="tm-cell tm-outside"></span></td><td aria-label="Live Oak Court 2: outside booking hours"><span class="tm-cell tm-outside"></span></td><td class="tm-gap"></td><td aria-label="Rose Garden Court 1: outside booking hours"><span class="tm-cell tm-outside"></span></td><td aria-label="Rose Garden Court 2: outside booking hours"><span class="tm-cell tm-outside"></span></td></tr>
+<tr class="tm-hour"><th scope="row">7:00 AM</th><td aria-label="Live Oak Court 1: available"><span class="tm-cell tm-available"></span></td><td aria-label="Live Oak Court 2: available"><span class="tm-cell tm-available"></span></td><td class="tm-gap"></td><td aria-label="Rose Garden Court 1: available"><span class="tm-cell tm-available"></span></td><td aria-label="Rose Garden Court 2: available"><span class="tm-cell tm-available"></span></td></tr>
+<tr><th scope="row">7:30 AM</th><td aria-label="Live Oak Court 1: available"><span class="tm-cell tm-available"></span></td><td aria-label="Live Oak Court 2: available"><span class="tm-cell tm-available"></span></td><td class="tm-gap"></td><td aria-label="Rose Garden Court 1: available"><span class="tm-cell tm-available"></span></td><td aria-label="Rose Garden Court 2: available"><span class="tm-cell tm-available"></span></td></tr>
+<tr class="tm-hour"><th scope="row">8:00 AM</th><td aria-label="Live Oak Court 1: available"><span class="tm-cell tm-available"></span></td><td aria-label="Live Oak Court 2: available"><span class="tm-cell tm-available"></span></td><td class="tm-gap"></td><td aria-label="Rose Garden Court 1: available"><span class="tm-cell tm-available"></span></td><td aria-label="Rose Garden Court 2: available"><span class="tm-cell tm-available"></span></td></tr>
+<tr><th scope="row">8:30 AM</th><td aria-label="Live Oak Court 1: available"><span class="tm-cell tm-available"></span></td><td aria-label="Live Oak Court 2: available"><span class="tm-cell tm-available"></span></td><td class="tm-gap"></td><td aria-label="Rose Garden Court 1: available"><span class="tm-cell tm-available"></span></td><td aria-label="Rose Garden Court 2: available"><span class="tm-cell tm-available"></span></td></tr>
+<tr class="tm-hour"><th scope="row">9:00 AM</th><td aria-label="Live Oak Court 1: available"><span class="tm-cell tm-available"></span></td><td aria-label="Live Oak Court 2: available"><span class="tm-cell tm-available"></span></td><td class="tm-gap"></td><td aria-label="Rose Garden Court 1: available"><span class="tm-cell tm-available"></span></td><td aria-label="Rose Garden Court 2: available"><span class="tm-cell tm-available"></span></td></tr>
+<tr><th scope="row">9:30 AM</th><td aria-label="Live Oak Court 1: available"><span class="tm-cell tm-available"></span></td><td aria-label="Live Oak Court 2: available"><span class="tm-cell tm-available"></span></td><td class="tm-gap"></td><td aria-label="Rose Garden Court 1: available"><span class="tm-cell tm-available"></span></td><td aria-label="Rose Garden Court 2: available"><span class="tm-cell tm-available"></span></td></tr>
+<tr class="tm-hour"><th scope="row">10:00 AM</th><td aria-label="Live Oak Court 1: available"><span class="tm-cell tm-available"></span></td><td aria-label="Live Oak Court 2: available"><span class="tm-cell tm-available"></span></td><td class="tm-gap"></td><td aria-label="Rose Garden Court 1: reserved or blocked"><span class="tm-cell tm-reserved"></span></td><td aria-label="Rose Garden Court 2: reserved or blocked"><span class="tm-cell tm-reserved"></span></td></tr>
+<tr><th scope="row">10:30 AM</th><td aria-label="Live Oak Court 1: available"><span class="tm-cell tm-available"></span></td><td aria-label="Live Oak Court 2: available"><span class="tm-cell tm-available"></span></td><td class="tm-gap"></td><td aria-label="Rose Garden Court 1: reserved or blocked"><span class="tm-cell tm-reserved"></span></td><td aria-label="Rose Garden Court 2: reserved or blocked"><span class="tm-cell tm-reserved"></span></td></tr>
+<tr class="tm-hour"><th scope="row">11:00 AM</th><td aria-label="Live Oak Court 1: reserved or blocked"><span class="tm-cell tm-reserved"></span></td><td aria-label="Live Oak Court 2: reserved or blocked"><span class="tm-cell tm-reserved"></span></td><td class="tm-gap"></td><td aria-label="Rose Garden Court 1: available"><span class="tm-cell tm-available"></span></td><td aria-label="Rose Garden Court 2: available"><span class="tm-cell tm-available"></span></td></tr>
+<tr><th scope="row">11:30 AM</th><td aria-label="Live Oak Court 1: reserved or blocked"><span class="tm-cell tm-reserved"></span></td><td aria-label="Live Oak Court 2: reserved or blocked"><span class="tm-cell tm-reserved"></span></td><td class="tm-gap"></td><td aria-label="Rose Garden Court 1: available"><span class="tm-cell tm-available"></span></td><td aria-label="Rose Garden Court 2: available"><span class="tm-cell tm-available"></span></td></tr>
+<tr class="tm-hour"><th scope="row">12:00 PM</th><td aria-label="Live Oak Court 1: reserved or blocked"><span class="tm-cell tm-reserved"></span></td><td aria-label="Live Oak Court 2: reserved or blocked"><span class="tm-cell tm-reserved"></span></td><td class="tm-gap"></td><td aria-label="Rose Garden Court 1: reserved or blocked"><span class="tm-cell tm-reserved"></span></td><td aria-label="Rose Garden Court 2: available"><span class="tm-cell tm-available"></span></td></tr>
+<tr><th scope="row">12:30 PM</th><td aria-label="Live Oak Court 1: reserved or blocked"><span class="tm-cell tm-reserved"></span></td><td aria-label="Live Oak Court 2: reserved or blocked"><span class="tm-cell tm-reserved"></span></td><td class="tm-gap"></td><td aria-label="Rose Garden Court 1: reserved or blocked"><span class="tm-cell tm-reserved"></span></td><td aria-label="Rose Garden Court 2: available"><span class="tm-cell tm-available"></span></td></tr>
+<tr class="tm-hour"><th scope="row">1:00 PM</th><td aria-label="Live Oak Court 1: available"><span class="tm-cell tm-available"></span></td><td aria-label="Live Oak Court 2: available"><span class="tm-cell tm-available"></span></td><td class="tm-gap"></td><td aria-label="Rose Garden Court 1: reserved or blocked"><span class="tm-cell tm-reserved"></span></td><td aria-label="Rose Garden Court 2: reserved or blocked"><span class="tm-cell tm-reserved"></span></td></tr>
+<tr><th scope="row">1:30 PM</th><td aria-label="Live Oak Court 1: available"><span class="tm-cell tm-available"></span></td><td aria-label="Live Oak Court 2: available"><span class="tm-cell tm-available"></span></td><td class="tm-gap"></td><td aria-label="Rose Garden Court 1: reserved or blocked"><span class="tm-cell tm-reserved"></span></td><td aria-label="Rose Garden Court 2: reserved or blocked"><span class="tm-cell tm-reserved"></span></td></tr>
+<tr class="tm-hour"><th scope="row">2:00 PM</th><td aria-label="Live Oak Court 1: available"><span class="tm-cell tm-available"></span></td><td aria-label="Live Oak Court 2: reserved or blocked"><span class="tm-cell tm-reserved"></span></td><td class="tm-gap"></td><td aria-label="Rose Garden Court 1: available"><span class="tm-cell tm-available"></span></td><td aria-label="Rose Garden Court 2: available"><span class="tm-cell tm-available"></span></td></tr>
+<tr><th scope="row">2:30 PM</th><td aria-label="Live Oak Court 1: available"><span class="tm-cell tm-available"></span></td><td aria-label="Live Oak Court 2: reserved or blocked"><span class="tm-cell tm-reserved"></span></td><td class="tm-gap"></td><td aria-label="Rose Garden Court 1: available"><span class="tm-cell tm-available"></span></td><td aria-label="Rose Garden Court 2: available"><span class="tm-cell tm-available"></span></td></tr>
+<tr class="tm-hour"><th scope="row">3:00 PM</th><td aria-label="Live Oak Court 1: available"><span class="tm-cell tm-available"></span></td><td aria-label="Live Oak Court 2: available"><span class="tm-cell tm-available"></span></td><td class="tm-gap"></td><td aria-label="Rose Garden Court 1: reserved or blocked"><span class="tm-cell tm-reserved"></span></td><td aria-label="Rose Garden Court 2: reserved or blocked"><span class="tm-cell tm-reserved"></span></td></tr>
+<tr><th scope="row">3:30 PM</th><td aria-label="Live Oak Court 1: available"><span class="tm-cell tm-available"></span></td><td aria-label="Live Oak Court 2: available"><span class="tm-cell tm-available"></span></td><td class="tm-gap"></td><td aria-label="Rose Garden Court 1: reserved or blocked"><span class="tm-cell tm-reserved"></span></td><td aria-label="Rose Garden Court 2: reserved or blocked"><span class="tm-cell tm-reserved"></span></td></tr>
+<tr class="tm-hour"><th scope="row">4:00 PM</th><td aria-label="Live Oak Court 1: available"><span class="tm-cell tm-available"></span></td><td aria-label="Live Oak Court 2: available"><span class="tm-cell tm-available"></span></td><td class="tm-gap"></td><td aria-label="Rose Garden Court 1: reserved or blocked"><span class="tm-cell tm-reserved"></span></td><td aria-label="Rose Garden Court 2: available 4:00 to 4:15 PM only"><span class="tm-cell tm-partial"></span></td></tr>
+<tr><th scope="row">4:30 PM</th><td aria-label="Live Oak Court 1: reserved or blocked"><span class="tm-cell tm-reserved"></span></td><td aria-label="Live Oak Court 2: reserved or blocked"><span class="tm-cell tm-reserved"></span></td><td class="tm-gap"></td><td aria-label="Rose Garden Court 1: reserved or blocked"><span class="tm-cell tm-reserved"></span></td><td aria-label="Rose Garden Court 2: reserved or blocked"><span class="tm-cell tm-reserved"></span></td></tr>
+<tr class="tm-hour"><th scope="row">5:00 PM</th><td aria-label="Live Oak Court 1: reserved or blocked"><span class="tm-cell tm-reserved"></span></td><td aria-label="Live Oak Court 2: reserved or blocked"><span class="tm-cell tm-reserved"></span></td><td class="tm-gap"></td><td aria-label="Rose Garden Court 1: outside booking hours"><span class="tm-cell tm-outside"></span></td><td aria-label="Rose Garden Court 2: outside booking hours"><span class="tm-cell tm-outside"></span></td></tr>
+<tr><th scope="row">5:30 PM</th><td aria-label="Live Oak Court 1: reserved or blocked"><span class="tm-cell tm-reserved"></span></td><td aria-label="Live Oak Court 2: reserved or blocked"><span class="tm-cell tm-reserved"></span></td><td class="tm-gap"></td><td aria-label="Rose Garden Court 1: outside booking hours"><span class="tm-cell tm-outside"></span></td><td aria-label="Rose Garden Court 2: outside booking hours"><span class="tm-cell tm-outside"></span></td></tr>
+<tr class="tm-hour"><th scope="row">6:00 PM</th><td aria-label="Live Oak Court 1: reserved or blocked"><span class="tm-cell tm-reserved"></span></td><td aria-label="Live Oak Court 2: reserved or blocked"><span class="tm-cell tm-reserved"></span></td><td class="tm-gap"></td><td aria-label="Rose Garden Court 1: outside booking hours"><span class="tm-cell tm-outside"></span></td><td aria-label="Rose Garden Court 2: outside booking hours"><span class="tm-cell tm-outside"></span></td></tr>
+<tr><th scope="row">6:30 PM</th><td aria-label="Live Oak Court 1: reserved or blocked"><span class="tm-cell tm-reserved"></span></td><td aria-label="Live Oak Court 2: reserved or blocked"><span class="tm-cell tm-reserved"></span></td><td class="tm-gap"></td><td aria-label="Rose Garden Court 1: outside booking hours"><span class="tm-cell tm-outside"></span></td><td aria-label="Rose Garden Court 2: outside booking hours"><span class="tm-cell tm-outside"></span></td></tr>
+<tr class="tm-hour"><th scope="row">7:00 PM</th><td aria-label="Live Oak Court 1: reserved or blocked"><span class="tm-cell tm-reserved"></span></td><td aria-label="Live Oak Court 2: reserved or blocked"><span class="tm-cell tm-reserved"></span></td><td class="tm-gap"></td><td aria-label="Rose Garden Court 1: outside booking hours"><span class="tm-cell tm-outside"></span></td><td aria-label="Rose Garden Court 2: outside booking hours"><span class="tm-cell tm-outside"></span></td></tr>
+<tr><th scope="row">7:30 PM</th><td aria-label="Live Oak Court 1: reserved or blocked"><span class="tm-cell tm-reserved"></span></td><td aria-label="Live Oak Court 2: reserved or blocked"><span class="tm-cell tm-reserved"></span></td><td class="tm-gap"></td><td aria-label="Rose Garden Court 1: outside booking hours"><span class="tm-cell tm-outside"></span></td><td aria-label="Rose Garden Court 2: outside booking hours"><span class="tm-cell tm-outside"></span></td></tr>
+<tr class="tm-hour"><th scope="row">8:00 PM</th><td aria-label="Live Oak Court 1: reserved or blocked"><span class="tm-cell tm-reserved"></span></td><td aria-label="Live Oak Court 2: reserved or blocked"><span class="tm-cell tm-reserved"></span></td><td class="tm-gap"></td><td aria-label="Rose Garden Court 1: outside booking hours"><span class="tm-cell tm-outside"></span></td><td aria-label="Rose Garden Court 2: outside booking hours"><span class="tm-cell tm-outside"></span></td></tr>
+<tr><th scope="row">8:30 PM</th><td aria-label="Live Oak Court 1: reserved or blocked"><span class="tm-cell tm-reserved"></span></td><td aria-label="Live Oak Court 2: reserved or blocked"><span class="tm-cell tm-reserved"></span></td><td class="tm-gap"></td><td aria-label="Rose Garden Court 1: outside booking hours"><span class="tm-cell tm-outside"></span></td><td aria-label="Rose Garden Court 2: outside booking hours"><span class="tm-cell tm-outside"></span></td></tr>
+<tr class="tm-hour"><th scope="row">9:00 PM</th><td aria-label="Live Oak Court 1: available"><span class="tm-cell tm-available"></span></td><td aria-label="Live Oak Court 2: reserved or blocked"><span class="tm-cell tm-reserved"></span></td><td class="tm-gap"></td><td aria-label="Rose Garden Court 1: outside booking hours"><span class="tm-cell tm-outside"></span></td><td aria-label="Rose Garden Court 2: outside booking hours"><span class="tm-cell tm-outside"></span></td></tr>
+<tr><th scope="row">9:30 PM</th><td aria-label="Live Oak Court 1: available"><span class="tm-cell tm-available"></span></td><td aria-label="Live Oak Court 2: reserved or blocked"><span class="tm-cell tm-reserved"></span></td><td class="tm-gap"></td><td aria-label="Rose Garden Court 1: outside booking hours"><span class="tm-cell tm-outside"></span></td><td aria-label="Rose Garden Court 2: outside booking hours"><span class="tm-cell tm-outside"></span></td></tr>
+
+</tbody>
+</table>
+<p class="tm-detail"><b>15-minute opening</b> &middot; Rose Garden, Court 2: <span style="white-space:nowrap">4:00&ndash;4:15 PM.</span></p>
+<a class="tm-link" href="https://ca-berkeley.civicrec.com/CA/berkeley-ca/catalog" target="_blank" rel="noopener noreferrer">Check availability &amp; reserve</a>
+<p class="tm-note">Each row covers the following 30 minutes. Outside booking hours is not verified as free. Reservation data does not show walk-up occupancy.</p>
+</article>
+<p class="tm-caption">Design preview &middot; Sample availability</p>
+</div>
